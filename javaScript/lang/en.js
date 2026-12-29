@@ -22,7 +22,7 @@ window.LANG_PACKS.en = {
     "stat1": "Graduate",
     "stat1sub": "SETEC Institute",
     "stat2": "Bachelor",
-    "stat2sub": "MIT degree",
+    "stat2sub": "MIS degree",
     "stat3": "Learning",
     "stat3sub": "Full-stack",
     "open": "Open to projects",
@@ -42,7 +42,7 @@ window.LANG_PACKS.en = {
   "about": {
     "kicker": "03 — About",
     "title": "A bit about who I am",
-    "p1": "I’m Kimhy, a recent graduate from SETEC Institute with a degree in Management Information Technology. I’m building a career as a full-stack developer, pairing a solid IT foundation with modern web tools.",
+    "p1": "I’m Kimhy, a recent graduate from SETEC Institute with a degree in Management Information Systems. I’m building a career as a full-stack developer, pairing a solid IT foundation with modern web tools.",
     "p2": "I believe great interfaces get out of the user’s way. My work aims to be fast, accessible, and built to last. When I’m not coding, I’m usually hiking or hunting for a good espresso.",
     "stack": "Stack & tools",
     "photoAlt": "Portrait of By Kimhy, full stack developer"
@@ -52,7 +52,7 @@ window.LANG_PACKS.en = {
     "title": "Studies & certificates",
     "degree": "Degree",
     "bachelor": "Bachelor Degree",
-    "major": "Management Information Technology",
+    "major": "Management Information Systems",
     "school": "School",
     "location": "Location",
     "phnomPenh": "Phnom Penh",
@@ -62,11 +62,41 @@ window.LANG_PACKS.en = {
     "viewTranscript": "View transcript",
     "certs": "Certificates",
     "view": "View",
-    "diplomaAlt": "SETEC Institute bachelor degree certificate for By Kimhy in Management Information Technology",
-    "transcriptAlt": "SETEC Institute bachelor transcript for By Kimhy in Management Information Technology"
+    "diplomaAlt": "SETEC Institute bachelor degree certificate for By Kimhy in Management Information Systems",
+    "transcriptAlt": "SETEC Institute bachelor transcript for By Kimhy in Management Information Systems"
+  },
+  "faq": {
+    "kicker": "05 — FAQ",
+    "title": "Quick answers",
+    "items": [
+      {
+        "q": "Who is By Kimhy?",
+        "a": "By Kimhy is a full stack developer from Phnom Penh, Cambodia, with a bachelor’s degree in Management Information Systems from SETEC Institute."
+      },
+      {
+        "q": "What technologies does By Kimhy work with?",
+        "a": "Frontend: HTML, CSS, JavaScript, Vue.js, React and Next.js. Backend: Node.js, Express and PHP/Laravel. By Kimhy also uses React Native, Bootstrap, jQuery and C++."
+      },
+      {
+        "q": "Is By Kimhy available for work?",
+        "a": "Yes. By Kimhy is open to junior developer roles, internships and collaborative projects."
+      },
+      {
+        "q": "What qualifications does By Kimhy have?",
+        "a": "A bachelor’s degree from SETEC Institute (2021–2025, GPA 3.82), a Cyber Security Essentials certificate from IT Academy STEP Cambodia, and three Cisco Networking Academy certificates: Introduction to Cybersecurity, Cyber Threat Management and Endpoint Security."
+      },
+      {
+        "q": "Which languages does By Kimhy speak?",
+        "a": "Khmer, English and Chinese. By Kimhy scored 208 out of 300 on the HSK Level 6 Chinese proficiency test in 2020."
+      },
+      {
+        "q": "How can I contact By Kimhy?",
+        "a": "Email kimhyby99@gmail.com or message @kimhy0325 on Telegram. By Kimhy is also on LinkedIn and GitHub (By-Kimhy)."
+      }
+    ]
   },
   "contact": {
-    "kicker": "05 — Contact",
+    "kicker": "06 — Contact",
     "title": "Let’s connect",
     "lead": "Open to junior developer roles, internships, and collaborative projects. Email, LinkedIn, GitHub, or Telegram all work.",
     "telegram": "Telegram",
@@ -77,7 +107,7 @@ window.LANG_PACKS.en = {
     "rights": "All rights reserved."
   },
   "seo": {
-    "title": "Kimhy — Full Stack Developer | by-kimhy.site",
+    "title": "By Kimhy — Full Stack Developer in Phnom Penh, Cambodia",
     "description": "Portfolio of By Kimhy, a full stack developer and SETEC Institute graduate in Cambodia. Building with HTML, CSS, JavaScript, Vue.js, React, Node.js, and Laravel.",
     "og": "Portfolio of By Kimhy, a full stack developer and SETEC Institute graduate in Cambodia. Open to junior developer roles, internships, and collaborations."
   },

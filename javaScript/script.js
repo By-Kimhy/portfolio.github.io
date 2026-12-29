@@ -316,6 +316,7 @@ function app() {
       }
       const ids = [
         "contact",
+        "faq",
         "blog",
         "reviews",
         "education",
