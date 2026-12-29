@@ -1,0 +1,48 @@
+# By Kimhy
+
+> By Kimhy is a full stack developer from Phnom Penh, Cambodia, with a bachelor’s degree in Management Information Systems from SETEC Institute.
+
+Portfolio of By Kimhy, a full stack developer and SETEC Institute graduate in Cambodia. Open to junior developer roles, internships, and collaborations.
+
+## Facts
+
+### What technologies does By Kimhy work with?
+
+Frontend: HTML, CSS, JavaScript, Vue.js, React and Next.js. Backend: Node.js, Express and PHP/Laravel. By Kimhy also uses React Native, Bootstrap, jQuery and C++.
+
+### Is By Kimhy available for work?
+
+Yes. By Kimhy is open to junior developer roles, internships and collaborative projects.
+
+### What qualifications does By Kimhy have?
+
+A bachelor’s degree from SETEC Institute (2021–2025, GPA 3.82), a Cyber Security Essentials certificate from IT Academy STEP Cambodia, and three Cisco Networking Academy certificates: Introduction to Cybersecurity, Cyber Threat Management and Endpoint Security.
+
+### Which languages does By Kimhy speak?
+
+Khmer, English and Chinese. By Kimhy scored 208 out of 300 on the HSK Level 6 Chinese proficiency test in 2020.
+
+### How can I contact By Kimhy?
+
+Email kimhyby99@gmail.com or message @kimhy0325 on Telegram. By Kimhy is also on LinkedIn and GitHub (By-Kimhy).
+
+## Certificates
+
+- Cyber Security Essentials, IT Academy STEP Cambodia (2025)
+- Introduction to Cybersecurity, Cisco Networking Academy (2025)
+- Cyber Threat Management, Cisco Networking Academy (2025)
+- Endpoint Security, Cisco Networking Academy (2025)
+- HSK Level 6, Confucius Institute Headquarters (2020)
+- IT Advanced Course, Samsung Electronics (2016)
+
+## Pages
+
+- [Portfolio (English)](https://by-kimhy.site/)
+- [Portfolio (Khmer)](https://by-kimhy.site/kh/)
+- [Portfolio (Chinese)](https://by-kimhy.site/cn/)
+
+## Profiles
+
+- [GitHub](https://github.com/By-Kimhy)
+- [LinkedIn](https://www.linkedin.com/in/by-kimhy-83a9351aa/)
+- [Telegram](https://t.me/kimhy0325)
